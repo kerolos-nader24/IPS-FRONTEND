@@ -15,64 +15,47 @@
 
 <body>
 
-<!-- Loader -->
 <div id="loader">
     <h1 class="scan">Initializing AI Engine...</h1>
 </div>
 
-<!-- Navbar -->
 <nav id="navbar">
 
     <div class="logo">IPS AI</div>
 
-    <ul class="nav-links">
-        <li>Features</li>
-        <li>Threat Map</li>
-        <li>About</li>
-    </ul>
+    <ul class="nav-links"></ul>
 
     <div class="auth-buttons">
         <a href="login.html" class="signin">Sign In</a>
         <a href="signup.html" class="register">Register</a>
     </div>
 
-    <div class="hamburger" onclick="toggleMenu()">
-        ☰
-    </div>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
 
 </nav>
 
-<!-- Mobile Menu -->
 <div id="mobileMenu">
-    <a href="#">Features</a>
-    <a href="#">Threat Map</a>
-    <a href="#">About</a>
     <a href="login.html">Sign In</a>
     <a href="signup.html">Register</a>
 </div>
 
-<!-- Hero -->
 <section class="hero">
     <canvas id="network"></canvas>
     <div id="globe"></div>
+
     <div class="hero-content">
         <h1 class="glow-text">AI-Powered Intrusion Prevention</h1>
         <p class="sub-text">for the Next Generation Networks</p>
         <small>Detect. Analyze. Stop threats before they strike.</small>
         <br>
-       <button class="cta" onclick="window.location.href='login.html'">
-Get Started
-</button>
-
+        <button class="cta" onclick="window.location.href='login.html'">
+            Get Started
+        </button>
     </div>
 </section>
 
-<!-- Counter -->
 <section class="counter">
     <h2><span id="threat-number">0</span> Threats Blocked Today</h2>
-</section>
-
-<!-- Features -->
 </section>
 
 <section class="features">
@@ -95,7 +78,20 @@ Get Started
     </div>
 </section>
 
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-content">
+    <h3>IPS AI</h3>
+    <p>AI-powered intrusion prevention for modern networks.</p>
+
+    
+
+    <small>© 2026 IPS AI — All rights reserved</small>
+  </div>
+</footer>
+
 <script src="landing.js"></script>
 
 </body>
 </html>
+
